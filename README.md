@@ -1,16 +1,16 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:153C61,100:38BDF8&height=220&section=header&text=Samuel%20Correa%20da%20Matta&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Backend%20%26%20AI&descAlignY=55&descSize=18"/>
+<img src="./header.svg" width="100%" alt="Samuel Correa da Matta - Software Engineer"/>
 
-<a href="https://github.com/samueldamatta">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Backend-focused+Software+Engineer;Building+AI-powered+solutions;Distributed+Systems+%26+Clean+Architecture;Python+%7C+TypeScript+%7C+System+Design" alt="Typing SVG"/>
-</a>
+<br><br>
+
+**Building systems. Engineering solutions. Creating impact.**
 
 <br>
 
 <a href="https://samuel-dev-bay.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://github.com/samueldamatta">
   <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white"/>
@@ -21,6 +21,7 @@
 </div>
 
 ---
+
 
 ## About Me
 
