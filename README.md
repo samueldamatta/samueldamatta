@@ -22,7 +22,7 @@
 
 ## About Me
 
-I'm a **Software Engineer with 3+ years of experience**, specializing in backend development, system architecture and AI-powered applications.
+I'm a **Software Engineer with 4+ years of experience**, specializing in backend development, system architecture and AI-powered applications.
 
 I focus on building reliable, maintainable and scalable software that solves real-world business problems.
 
