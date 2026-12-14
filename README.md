@@ -26,24 +26,6 @@ I'm a **Software Engineer with 4+ years of experience**, specializing in backend
 
 I focus on building reliable, maintainable and scalable software that solves real-world business problems.
 
-```python
-class SoftwareEngineer:
-    def __init__(self):
-        self.name = "Samuel Correa da Matta"
-        self.location = "Brazil"
-        self.role = "Software Engineer"
-        self.languages = ["Python", "TypeScript"]
-        self.focus = [
-            "Backend Engineering",
-            "AI Agents",
-            "Distributed Systems",
-            "Software Architecture"
-        ]
-
-    def mission(self):
-        return "Build reliable software that creates real impact."
-```
-
 - Building backend systems and RESTful APIs.
 - Developing intelligent agents and LLM-powered solutions.
 - Designing asynchronous and event-driven architectures.
