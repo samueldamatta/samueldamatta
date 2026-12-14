@@ -15,9 +15,6 @@
 <a href="https://github.com/samueldamatta">
   <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<img src="https://img.shields.io/badge/Open%20to-Remote%20Opportunities-0284C7?style=for-the-badge"/>
-
 </div>
 
 ---
